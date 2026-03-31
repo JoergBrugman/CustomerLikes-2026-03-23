@@ -19,4 +19,13 @@ codeunit 50201 "BSCL Subscriber Store"
             Error(OnBeforeDeleteBookErr, Rec.TableCaption, Rec."No.");
         IsHandled := true;
     end;
+
+    // [EventSubscriber(ObjectType::Table, Database::Customer, OnAfterValidateEvent, "BSB Favorite Book No.", true, true)]
+    // local procedure CustOnAfterValidateFavoriteBookNo(var Rec: Record Customer; var xRec: Record Customer)
+    // begin
+    //     if Rec."BSB Favorite Book No." <> xRec."BSB Favorite Book No." then
+    //         Rec.Modify()
+    // end;
+
+
 }
